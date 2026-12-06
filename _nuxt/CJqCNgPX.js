@@ -1,0 +1,1 @@
+import"./DIteLLGD.js";import"./DSuCCqXh.js";import"./CTNLqGaf.js";function e(e){return new URL(globalThis.location.href)}export{e as t};
