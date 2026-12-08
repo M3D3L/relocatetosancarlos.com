@@ -1,0 +1,1 @@
+import{k as e,mt as t,qt as n,v as r,xt as i}from"./DVRkMeDb.js";import{t as a}from"./Btkrn1Ht.js";var o=e({__name:`admin`,setup(e){return(e,o)=>(t(),r(a,{"header-only":``},{default:n(()=>[i(e.$slots,`default`)]),_:3}))}});export{o as default};
