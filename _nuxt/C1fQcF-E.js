@@ -1,0 +1,1 @@
+import"./C5iFnudI.js";import"./CURuy-OA.js";function e(e){return new URL(globalThis.location.href)}export{e as t};
