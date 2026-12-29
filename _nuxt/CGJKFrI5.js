@@ -1,0 +1,1 @@
+function e(e,t){if(typeof e!=`number`&&typeof e!=`string`||typeof e==`string`&&!e.trim())return null;let n=Number(e);return Number.isFinite(n)&&Math.abs(n)<=t?n:null}function t(t,n){let r=e(t,90),i=e(n,180);return r===null||i===null?null:{lat:r,lng:i}}function n(e,n,r){return r||t(e,n)?{lat:e,long:n}:{}}export{n,t};
