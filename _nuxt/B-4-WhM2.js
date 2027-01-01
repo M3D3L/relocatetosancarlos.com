@@ -1,0 +1,1 @@
+function e(e){let t=e.replace(/^\/+|\/+$/g,``);if(!t)throw Error(`A blog post slug is required`);return`/blog/${t}/`}export{e as t};
